@@ -2,7 +2,7 @@
 
 **See which customers are about to leave, and exactly why.**
 
-**[Try the live app](https://churn-radar-v1.streamlit.app/)**
+**[Try the live app](https://churn-lens-v1.streamlit.app/)**
 
 ![ChurnLens](images/app.png)
 
@@ -26,8 +26,6 @@ Tested on 1,409 customers the model had never seen:
 - **Month-to-month contracts:** 43% churn, versus 3% on two-year plans
 - **New customers:** 47% churn in the first year, versus 10% after four years
 - **Electronic check payers:** 45% churn, versus 15-19% for other methods
-
-![What drives churn](images/shap_summary.png)
 
 ## Under the hood
 Python, XGBoost, SHAP, SQL, Streamlit, Plotly
