@@ -71,7 +71,7 @@ else:
     level, color = "High", "#EF4444"
 
 # ---------- main page ----------
-st.title("Churn Radar")
+st.title("Churn Lens")
 st.caption("Predict which telecom customers are about to leave, and why.")
 
 left, right = st.columns([1.2, 1])
