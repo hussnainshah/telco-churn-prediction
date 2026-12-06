@@ -4,7 +4,7 @@ import joblib
 import shap
 import plotly.graph_objects as go
 
-st.set_page_config(page_title="Churn Radar", layout="wide")
+st.set_page_config(page_title="Churn Lens", layout="wide")
 
 st.markdown("""
 <style>
@@ -20,7 +20,6 @@ model = joblib.load("models/xgb_churn.joblib")
 columns = joblib.load("models/columns.joblib")
 CUTOFF = 0.3
 
-# ---------- sidebar: inputs ----------
 st.sidebar.header("Customer profile")
 
 st.sidebar.subheader("Account")
@@ -117,7 +116,7 @@ explainer = shap.TreeExplainer(model)
 sv = explainer(row)
 contrib = pd.Series(sv.values[0], index=columns)
 top = contrib.reindex(contrib.abs().sort_values(ascending=False).index)[:6]
-top = top.iloc[::-1]  # flip so the biggest sits at the top of the chart
+top = top.iloc[::-1]  
 
 bar = go.Figure(go.Bar(
     x=top.values,
